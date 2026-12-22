@@ -1192,3 +1192,10 @@ footer .btn.btn-secondary:hover {
     width: 80px;
   }
 }
+
+/* Polimento: rótulos pequenos em caixa normal, sem tracking largo (legibilidade) */
+.germano .eyebrow, .germano .tag, .germano .offer-card .tag, .germano .btn, .germano nav a, .germano summary, .germano .offer-actions, .germano .steps li::before {
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+.germano .tag, .germano .offer-card .tag, .germano .eyebrow { font-size: 0.8125rem; }
