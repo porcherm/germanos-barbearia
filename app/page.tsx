@@ -28,6 +28,16 @@ export default function Home() {
       </section>
       <section className="heritage-note section">
         <div className="wrap">
+          <p className="eyebrow">Clássico no detalhe</p>
+          <h2>Um corte pensado nos acabamentos.</h2>
+          <p>
+            Consulte as opções de cabelo e barba e converse com a equipe sobre
+            o resultado que você procura para a sua visita.
+          </p>
+        </div>
+      </section>
+      <section className="heritage-note section">
+        <div className="wrap">
           <Heading
             title="Cabelo e barba, do seu jeito."
             description={business.intro}
